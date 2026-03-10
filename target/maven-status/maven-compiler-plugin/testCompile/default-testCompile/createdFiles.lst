@@ -1,0 +1,9 @@
+pages\InventoryPage.class
+pages\CheckoutCompletePage.class
+pages\LoginPage.class
+tests\LoginTests.class
+pages\CartPage.class
+pages\CheckoutOverviewPage.class
+tests\BaseTest.class
+tests\ShoppingTests.class
+pages\CheckoutInformationPage.class
